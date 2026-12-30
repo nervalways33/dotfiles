@@ -30,6 +30,7 @@ link_config() {
 link_config "$repo_dir/.config/niri" "$config_dir/niri"
 link_config "$repo_dir/.config/noctalia" "$config_dir/noctalia"
 link_config "$repo_dir/ajazz" "$data_dir/dotfiles-ajazz"
+link_config "$repo_dir/.config/noctalia/plugins/ajazz-battery" "$data_dir/noctalia/plugins/ajazz-battery"
 for app in easyeffects fastfetch ghostty; do
     link_config "$repo_dir/.config/$app" "$config_dir/$app"
 done
