@@ -1,0 +1,22 @@
+{
+  "id": "ajazz-battery",
+  "name": "AJAZZ Mouse Battery",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "3.6.0",
+  "author": "ajazz-tui",
+  "license": "MIT",
+  "description": "Shows AJAZZ AJ179 NL battery level and DPI in the Noctalia bar.",
+  "tags": ["Bar", "Utility", "Battery"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "pollInterval": 10000,
+      "showDpi": false
+    }
+  }
+}

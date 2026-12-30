@@ -1,0 +1,10 @@
+id = "local/ajazz-battery"
+name = "AJAZZ Mouse Battery"
+version = "1.0.0"
+plugin_api = 3
+author = "ajazz-tui"
+description = "Shows AJAZZ AJ179 NL battery level and DPI in the Noctalia bar."
+
+[[widget]]
+id = "ajazz-battery"
+entry = "widget.luau"
