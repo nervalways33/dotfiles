@@ -1,0 +1,86 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "padding": {
+            "top": 1,
+            "left": 1,
+            "right": 3
+        },
+        "color": {
+            "1": "#7e9cd8",
+            "2": "#7fb4ca"
+        }
+    },
+    "display": {
+        "separator": "  ",
+        "color": {
+            "keys": "#e6c384",
+            "title": "#7e9cd8",
+            "output": "#dcd7ba",
+            "separator": "#727169"
+        }
+    },
+    "modules": [
+        "title",
+        {
+            "type": "separator",
+            "string": "─"
+        },
+        {
+            "type": "os",
+            "key": "󰣇 OS     "
+        },
+        {
+            "type": "command",
+            "key": "󰃭 OS Age ",
+            "text": "d=$(awk '/\\[ALPM\\] transaction started/ {gsub(/^\\[/, \"\", $1); print substr($1,1,10); exit}' /var/log/pacman.log); if [ -n \"$d\" ]; then n=$(( ($(date +%s) - $(date -d \"$d\" +%s)) / 86400 )); printf \"%s days (installed %s)\\n\" \"$n\" \"$d\"; else printf 'unknown (pacman.log unavailable)\\n'; fi",
+            "useOutput": "stdout",
+            "parallel": false
+        },
+        {
+            "type": "kernel",
+            "key": "󰒋 Kernel "
+        },
+        {
+            "type": "uptime",
+            "key": "󰅐 Uptime "
+        },
+        {
+            "type": "packages",
+            "key": "󰏖 Pkgs   "
+        },
+        {
+            "type": "shell",
+            "key": "󰆍 Shell  "
+        },
+        {
+            "type": "wm",
+            "key": "󱂬 WM     "
+        },
+        {
+            "type": "terminal",
+            "key": "󰞷 Term   "
+        },
+        {
+            "type": "cpu",
+            "key": "󰻠 CPU    "
+        },
+        {
+            "type": "gpu",
+            "key": "󰢮 GPU    "
+        },
+        {
+            "type": "memory",
+            "key": "󰍛 RAM    "
+        },
+        {
+            "type": "disk",
+            "key": "󰋊 Disk   "
+        },
+        "break",
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}

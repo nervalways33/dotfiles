@@ -30,6 +30,12 @@ link_config() {
 link_config "$repo_dir/.config/niri" "$config_dir/niri"
 link_config "$repo_dir/.config/noctalia" "$config_dir/noctalia"
 link_config "$repo_dir/ajazz" "$data_dir/dotfiles-ajazz"
+for app in easyeffects fastfetch ghostty; do
+    link_config "$repo_dir/.config/$app" "$config_dir/$app"
+done
+for image in "$repo_dir"/wallpapers/*.png; do
+    link_config "$image" "$HOME/Изображения/$(basename -- "$image")"
+done
 if [[ -n "$backup_dir" ]]; then
     printf 'Backup: %s\n' "$backup_dir"
 fi
